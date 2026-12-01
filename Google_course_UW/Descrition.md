@@ -1,7 +1,7 @@
 # Google Course UW
 
 # AI English coach - Trener językowy AI
-Link to app: [https://gemini.google.com/app/edcabafb17d43093](https://gemini.google.com/share/d/1EQ34SP4U_Z6MP2hPqd9g1D2s5aKUBlXY?usp=sharing)
+[Link to app](https://gemini.google.com/share/d/1EQ34SP4U_Z6MP2hPqd9g1D2s5aKUBlXY?usp=sharing)
 
 ## Illustrative photo
 <img width="1916" height="933" alt="Zrzut ekranu 2026-12-01 112336" src="https://github.com/user-attachments/assets/4e057410-1d1f-49bb-9f33-ad8683c7897d" />
