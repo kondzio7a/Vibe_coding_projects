@@ -50,3 +50,7 @@ Aby rozpocząć korzystanie z aplikacji **Angel's weights**, wystarczy otworzyć
 * **Frontend:** HTML5, JavaScript (ES6+), Tailwind CSS, wektorowe grafiki SVG (interaktywne mapy anatomiczne i logo)
 * **Backend & Auth:** Firebase (Authentication + Firestore Database)
 * **Eksport danych:** SheetJS (generowanie arkuszy `.xlsx`), JSON
+
+## Status projektu i plany rozwoju
+
+Projekt znajduje się w ciągłym rozwoju — obecna wersja stanowi jego podstawową, w pełni funkcjonalną bazę (MVP) stworzoną do codziennego użytku na siłowni. W dalszych etapach aplikacja będzie sukcesywnie rozbudowywana m.in. o ranking wśród znajomych oraz kolejne funkcje, których potrzeba pojawi się bezpośrednio podczas moich własnych treningów.
